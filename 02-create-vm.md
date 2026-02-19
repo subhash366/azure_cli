@@ -12,8 +12,10 @@ az group create --name learn-azure-cli --location eastus
 az config set defaults.group=learn-azure-cli
 ```
 ### assign the resource group
-
+```
 $learn-azure-cli = "myResourceGroup"
+
+```
 ### Create VM with Vnet
 
 ```
